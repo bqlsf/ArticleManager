@@ -1,0 +1,85 @@
+<mxfile host="65bd71144e">
+    <diagram id="cvuCK2QQtpDSTnypPHg0" name="Page-1">
+        <mxGraphModel dx="2544" dy="1193" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-7" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="" vertex="1">
+                    <mxGeometry height="240" width="120" x="100" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-8" parent="1OGMDwRI8_Q6SJCutqnJ-7" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+                    <mxGeometry height="40" width="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-9" parent="1OGMDwRI8_Q6SJCutqnJ-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=#6c8ebf;overflow=hidden;fillColor=#dae8fc;pointerEvents=1;" value="article" vertex="1">
+                    <mxGeometry height="40" width="120" as="geometry">
+                        <mxRectangle height="40" width="120" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-10" parent="1OGMDwRI8_Q6SJCutqnJ-7" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+                    <mxGeometry height="200" width="120" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-11" parent="1OGMDwRI8_Q6SJCutqnJ-10" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgba(0, 0, 0, 0.88), rgba(237, 237, 237, 0.88)); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgba(0, 0, 0, 0.88), rgba(237, 237, 237, 0.88)); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap;&quot;&gt;dentifian&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgba(0, 0, 0, 0.88), rgba(237, 237, 237, 0.88)); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap;&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgba(0, 0, 0, 0.88), rgba(237, 237, 237, 0.88)); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap;&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); white-space: pre-wrap; color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;référence&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;rgba(0, 0, 0, 0.88)&quot; face=&quot;Nunito Sans, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px; white-space-collapse: preserve;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/font&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;nom&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;description&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;prix&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;quantité&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;date&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;span style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31); color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;&lt;table style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;tbody style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;tr style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;td style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;td style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;br style=&quot;scrollbar-color: rgba(121, 121, 121, 0.4) rgb(31, 31, 31);&quot;&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="200" width="120" as="geometry">
+                        <mxRectangle height="200" width="120" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-13" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;swimlaneFillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+                    <mxGeometry height="190" width="120" x="700" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-14" parent="1OGMDwRI8_Q6SJCutqnJ-13" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+                    <mxGeometry height="40" width="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-15" parent="1OGMDwRI8_Q6SJCutqnJ-14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="categorie" vertex="1">
+                    <mxGeometry height="40" width="120" as="geometry">
+                        <mxRectangle height="40" width="120" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-16" parent="1OGMDwRI8_Q6SJCutqnJ-13" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+                    <mxGeometry height="150" width="120" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-17" parent="1OGMDwRI8_Q6SJCutqnJ-16" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;pointerEvents=1;" value="id&amp;nbsp;&lt;div&gt;&lt;br&gt;&lt;div&gt;nom&amp;nbsp;&lt;/div&gt;&lt;div&gt;description&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="150" width="120" as="geometry">
+                        <mxRectangle height="150" width="120" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="apartient" vertex="1">
+                    <mxGeometry height="80" width="80" x="390" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-19" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.005;entryY=0.431;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="1OGMDwRI8_Q6SJCutqnJ-16" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="470" y="190" as="sourcePoint"/>
+                        <mxPoint x="550" y="190" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-20" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.625;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="1OGMDwRI8_Q6SJCutqnJ-18" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="220" y="200" as="sourcePoint"/>
+                        <mxPoint x="300" y="200" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.1" vertex="1">
+                    <mxGeometry height="30" width="60" x="220" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0.N" vertex="1">
+                    <mxGeometry height="30" width="60" x="610" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-25" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;curved=1;endArrow=none;endFill=0;" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="120" y="165" as="sourcePoint"/>
+                        <mxPoint x="200" y="165" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="1OGMDwRI8_Q6SJCutqnJ-26" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;curved=1;endArrow=none;endFill=0;" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="720" y="165" as="sourcePoint"/>
+                        <mxPoint x="800" y="165" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
